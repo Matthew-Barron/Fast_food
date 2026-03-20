@@ -1,0 +1,128 @@
+/* ----------------------------
+   Fonts
+---------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap');
+
+body {
+    background-color: #FFF4E1;  /* Warm beige background */
+    color: #3E2F2F;             /* Dark chocolate text */
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ----------------------------
+   Headings
+---------------------------- */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    color: #3E2F2F;
+}
+
+/* ----------------------------
+   Navbar
+---------------------------- */
+.navbar {
+    background-color: #3E2F2F !important; /* Dark terracotta */
+}
+
+.navbar-brand {
+    color: #F5E4D0 !important; /* Soft cream */
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+    color: #F5E4D0 !important; /* Soft cream links */
+    transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #E6A157 !important; /* Golden honey hover */
+}
+
+.btn-outline-light {
+    color: #F5E4D0;
+    border-color: #F5E4D0;
+    transition: all 0.3s;
+}
+
+.btn-outline-light:hover {
+    background-color: #D96459; /* Deep coral hover */
+    color: #FFF4E1;
+    border-color: #D96459;
+}
+
+/* ----------------------------
+   Buttons
+---------------------------- */
+.btn-primary {
+    background-color: #D96459; /* Deep coral */
+    border-color: #D96459;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #E6A157; /* Golden honey hover */
+    border-color: #E6A157;
+}
+
+/* ----------------------------
+   Hero Section
+---------------------------- */
+.hero {
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+.hero .btn {
+    font-size: 1.1rem;
+    padding: 12px 30px;
+}
+
+/* ----------------------------
+   Responsive Image (if used)
+---------------------------- */
+.hero img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ----------------------------
+   Links and Accent
+---------------------------- */
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: #E6A157; /* Golden honey accent on hover */
+}
+
+/* ----------------------------
+   Additional Spacing
+---------------------------- */
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.col-md-6{
+     margin-left: 200px ;
+}
+/* Uniform card images */
+.card-img-top {
+    height: 300px;         /* same height for all images */
+    object-fit: cover;     /* crop/scale without distortion */
+    width: 100%;           /* fill the card width */
+    border-radius: 8px 8px 0 0; /* keep top corners rounded */
+}
